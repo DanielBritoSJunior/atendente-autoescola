@@ -25,7 +25,7 @@ def perguntar(pergunta):
 
 for p in [
     "Vocês aceitam Pix?",
-    "Tem aula à noite?"
+    "Tem aula à noite?",
     "Posso parcelar em 10x?",  # teste: a resposta não está no arquivo
 ]:
     print("Cliente:", p)
